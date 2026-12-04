@@ -154,7 +154,8 @@ Orders with no discount earn more profit (1,770,695) than the whole business (1,
 ```
 excel-sales-analysis-dashboard/
 ├── screenshots/
-│   └── dashboard.png
+│   └── 1.png
+    └── 2.png
 ├── Sales_Analysis.xlsx           (cleaned data, Pivot Tables, dashboard)
 └── README.md
 ```
